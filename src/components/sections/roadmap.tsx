@@ -3,7 +3,6 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 
 export const roadmap = [
-  { title: "Хүргэлтийн тооцоо", text: "Хүргэлтийн захиалга, тооцооллыг апп-д нэгтгэнэ." },
   { title: "Урамшууллын модуль", text: "Хэрэглэгчдэд зориулсан урамшуулал, хөнгөлөлтийн систем." },
   { title: "Офлайн горим", text: "Интернэтгүй үед ч борлуулалт хийх боломж." },
   { title: "Тооллого", text: "Бараа материалын тооллогыг аппликейшн дотроос хийнэ." },

@@ -1,50 +1,50 @@
 import {
+  PackagePlus,
   ShoppingCart,
-  Boxes,
-  Warehouse,
-  Building2,
-  Users,
-  Handshake,
-  TrendingUp,
-  Receipt,
-  BarChart3,
-  PieChart,
-  Bell,
-  LineChart,
-  ArrowLeftRight,
-  LayoutDashboard,
-  UserCog,
   Store,
-  CreditCard,
   Split,
+  CreditCard,
   RotateCcw,
+  HandCoins,
+  Handshake,
+  Receipt,
+  ArrowLeftRight,
   Truck,
+  BarChart3,
+  FileDown,
+  ClipboardCheck,
+  Settings2,
+  Building2,
+  UserCog,
+  Activity,
+  Bell,
+  CalendarSearch,
 } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { RevealGroup, RevealItem } from "@/components/ui/reveal";
 
 export const features = [
-  { icon: ShoppingCart, title: "Борлуулалт бүртгэл", text: "Хурдан бөгөөд энгийн хэдэн товшилтоор борлуулалтаа бүртгэх боломжтой." },
-  { icon: Boxes, title: "Бараа материал", text: "Бүх барааны нөөцийг нэг дороос хянана." },
-  { icon: Warehouse, title: "Нөөцийн удирдлага", text: "Хэдэн ширхэг үлдсэнийг үргэлж мэднэ." },
-  { icon: Building2, title: "Салбар удирдлага", text: "Олон дэлгүүрээ нэг апп-аас хянана." },
-  { icon: Users, title: "Харилцагчийн авлага", text: "Зээлдэгсдийн бүртгэл, төлбөрийн хугацаа." },
-  { icon: Handshake, title: "Нийлүүлэгчийн төлбөр", text: "Нийлүүлэгч рүү өгөх төлбөрөө хянана." },
-  { icon: TrendingUp, title: "Орлого", text: "Өдөр тутмын орлогоо автоматаар бүртгэнэ." },
-  { icon: Receipt, title: "Зарлага", text: "Бизнесийн зардлаа ангилж бүртгэнэ." },
-  { icon: BarChart3, title: "Борлуулалтын тайлан", text: "Өдөр, сар, жилээр дэлгэрэнгүй тайлан." },
-  { icon: PieChart, title: "Ашгийн тайлан", text: "Цэвэр ашгаа бодит цагт хардаг." },
-  { icon: Bell, title: "Ухаалаг мэдэгдэл", text: "Бараа дуусах, авлага, өглөг, дуусах хугацааг сануулна." },
-  { icon: LineChart, title: "Анализ", text: "Борлуулалтын чиг хандлагыг ойлгоно." },
-  { icon: ArrowLeftRight, title: "Бараа шилжүүлэг", text: "Салбар хооронд барааг шилжүүлнэ." },
-  { icon: LayoutDashboard, title: "Эзэмшигчийн хяналтын самбар", text: "Бүх салбараа нэг эрхээр харна." },
-  { icon: UserCog, title: "Хэрэглэгчийн эрх", text: "Ажилтан бүрт тохируулсан эрх өгнө." },
-  { icon: Store, title: "Олон салбар", text: "Хэдэн ч дэлгүүрийг нэг бүртгэлээр удирдана." },
-  { icon: CreditCard, title: "Төлбөрийн хэлбэр", text: "Өөрийн дэлгүүрт ашиглагддаг төлбөрийн хэлбэрүүдийг аппликейшнээсээ тохируулна." },
-  { icon: Split, title: "Хосолсон төлбөр", text: "Нэг гүйлгээг хэд хэдэн төлбөрийн хэлбэрээр сонгож борлуулалт бүртгэнэ." },
-  { icon: RotateCcw, title: "Буцаалт", text: "Буцаасан бараагаа хялбар бүртгэнэ." },
-  { icon: Truck, title: "Хүргэлт", text: "Онлайнаар зарсан борлуулалт Хүргэлт цэс рүү бүртгэгдэнэ." },
+  { icon: PackagePlus, title: "Бараа бүртгэл", text: "Нэг төрлийн бараанаас өнгө, размер, тоо ширхэгээр нь хэдийг ч бүртгэнэ." },
+  { icon: ShoppingCart, title: "Бараа зарах", text: "Нэр эсвэл кодоор хайж сагсална. Зарах үнийг тухай бүрт өөрчилж болно." },
+  { icon: Store, title: "Онлайн ба дэлгүүр", text: "Борлуулалтын төрлөө сонгоно. Онлайн борлуулалт хүргэлт рүү автоматаар орно." },
+  { icon: Split, title: "Хосолсон төлбөр", text: "Хэд хэдэн төлбөрийн хэлбэр сонгож, төлөх дүнг хувааж оруулна." },
+  { icon: CreditCard, title: "Төлбөрийн хэрэгсэл", text: "Pocket, Storepay гэх мэт дэлгүүртээ тохирсон хэрэгслийг нэмж, хасна." },
+  { icon: RotateCcw, title: "Буцаалт", text: "Дэлгүүрээс зарсан болон хүргэлтээр тулгасан бараанаас нэр, кодоор хайж буцаана." },
+  { icon: HandCoins, title: "Авлага", text: "Зээлээр зарсан бараа зээлдэгчийн мэдээлэлтэй автоматаар бүртгэгдэнэ." },
+  { icon: Handshake, title: "Өглөг", text: "Бараа материалтай холбоотой өглөгөө гараар бүртгэж хянана." },
+  { icon: Receipt, title: "Зарлага", text: "Эзэн болон худалдагч өдөр тутмын зарлагаа бүртгэнэ." },
+  { icon: ArrowLeftRight, title: "Бараа шилжүүлэг", text: "Эзэн, худалдагч хооронд агуулах, салбарын барааг шилжүүлнэ." },
+  { icon: Truck, title: "Хүргэлт", text: "Хүргэлтийн ажилтан, хөлсөө оруулж, бүрэн эсвэл хэсэгчлэн тулгана." },
+  { icon: BarChart3, title: "Тайлан", text: "Өртөг, цэвэр ашиг, алдагдал, буцаалт, онлайн ба дэлгүүрийн борлуулалтын явц." },
+  { icon: FileDown, title: "Тайлан татах, илгээх", text: "Сонгосон хугацааны тайлангаа татаж авах эсвэл имэйлээр илгээнэ." },
+  { icon: ClipboardCheck, title: "Өдрийн хаалт", text: "Өдрийн бүх үйлдлээ эзэн рүү илгээнэ. Эзэн баталж, зөрүүтэй бол шалтгаантай цуцална." },
+  { icon: Settings2, title: "Миний дэлгүүр", text: "Салбарын эрх сунгах, төлбөрийн түүх харах, худалдагч хуваарилах, нэр зураг солих." },
+  { icon: Building2, title: "Олон салбар", text: "Нэг дэлгүүрт хэдэн ч салбар бүртгэнэ." },
+  { icon: UserCog, title: "Худалдагчийн эрх", text: "Салбар бүрт 5 хүртэл худалдагч, эрхийг нь эзэн өөрөө хязгаарлана." },
+  { icon: Activity, title: "Бодит цагийн хяналт", text: "Бүх салбарын борлуулалт дэлгүүрийн эзэнд realtime харагдана." },
+  { icon: Bell, title: "Ухаалаг мэдэгдэл", text: "Үлдэгдэл тохируулсан тооноос доошлох, авлага, өглөгийн хугацаа дөхөхөд сануулна." },
+  { icon: CalendarSearch, title: "Хугацаагаар хайх", text: "Аль ч цэсэнд эхлэх, дуусах огноо сонгож мэдээллээ шүүнэ." },
 ];
 
 /** Contents page: every function the notebook has, one ruled line each. */
@@ -57,7 +57,7 @@ export function Features() {
           tone="ink"
           tabTop="9rem"
           title="Бизнест хэрэгтэй бүх үйлдэл нэг дор"
-          description="Борлуулалт, бараа бүртгэл, авлага, өглөг, хүргэлт тайлан — Цахим дэвтэр бүгдийг нэг дор шингээв."
+          description="Борлуулалт, бараа, авлага, өглөг, хүргэлт, хаалт, тайлан — Цахим дэвтэр бүгдийг нэг дор шингээв."
         />
 
         <RevealGroup
