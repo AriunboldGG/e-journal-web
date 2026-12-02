@@ -4,7 +4,7 @@ export const SITE = {
   companyNameEn: "Tsakhim Devter Soft LLC",
   url: "https://tsahimdevter.mn",
   email: "info@tsahimdevter.mn",
-  phone: "+976 8800 0000",
+  phone: "+976 9103 1616",
   facebook: "https://facebook.com/tsakhimdevter",
   address: "Улаанбаатар хот, Сүхбаатар дүүрэг",
   hours: "Даваа–Баасан, 09:00–18:00",
